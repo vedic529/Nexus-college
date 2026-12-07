@@ -1,0 +1,553 @@
+<!DOCTYPE html><html lang="en-AU"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Information | Nexus College Australia</title>
+  <link rel="stylesheet" href="/assets/styles.css">
+  
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Manrope:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+<meta name="description" content="Explore proposed qualifications in mental health, counselling and quality auditing at Nexus College Australia. ASQA registration is pending."><style>html{scroll-padding-top:150px}body{overflow-wrap:break-word}*{min-width:0}@media(max-width:639px){header>div>div{gap:8px}footer a[href^="mailto:"]{overflow-wrap:anywhere}}:focus-visible{outline:2px solid #006B78;outline-offset:2px}</style></head>
+<body class="bg-surface text-on-surface font-body antialiased min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+  <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:top-xs focus:left-xs focus:z-50 focus:bg-secondary focus:text-on-secondary text-primary bg-surface px-sm py-xs rounded font-label text-label-md">
+    Skip to main content
+  </a>
+
+  <!-- Shared Header -->
+  <header class="sticky top-0 z-40 bg-surface border-b border-outline">
+    <!-- Single Top Registration Status Banner -->
+    <div role="region" aria-label="Registration status notice" data-component-id="banner-info" data-component-type="banner" data-component-variant="info" class="bg-notice-bg border-b border-outline text-on-notice px-md py-xs">
+      <div class="max-w-[1200px] mx-auto flex items-center justify-center gap-xs text-center">
+        <span class="material-symbols-outlined text-secondary text-[18px] shrink-0" aria-hidden="true">info</span>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-notice">
+          Nexus College Australia is currently completing the ASQA registration process. Enrolments are not yet open.
+        </p>
+      </div>
+    </div>
+
+    <div class="max-w-[1200px] mx-auto px-md h-[76px] flex items-center justify-between gap-md">
+      <a href="/" class="flex items-center gap-xs shrink-0 rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary focus-visible:ring-offset-2" aria-label="Nexus College Australia Home">
+        <div class="w-[56px] h-[44px] overflow-hidden bg-surface shrink-0 flex items-center justify-center">
+          <img src="/assets/image-b02dfbdb7d11.png" alt="Nexus logo" class="w-full h-full object-cover scale-[1.40] translate-y-[2%]">
+        </div>
+        <div class="flex flex-col leading-tight">
+          <span class="font-headline text-title-md text-primary tracking-tight">College Australia</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-md">
+        <a href="/" class="min-h-[44px] inline-flex items-center px-xs font-label text-label-md text-on-surface hover:text-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary rounded-sm transition-colors duration-state-change">
+          Home
+        </a>
+        <a href="/courses" class="min-h-[44px] inline-flex items-center px-xs font-label text-label-md text-on-surface hover:text-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary rounded-sm transition-colors duration-state-change">
+          Courses
+        </a>
+        <a href="/#about-nexus" class="min-h-[44px] inline-flex items-center px-xs font-label text-label-md text-on-surface hover:text-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary rounded-sm transition-colors duration-state-change">
+          About Nexus
+        </a>
+
+        <!-- Student Information Active Dropdown -->
+        <div class="relative group">
+          <button type="button" id="student-info-menu-btn" aria-expanded="false" aria-haspopup="true" aria-controls="student-info-dropdown" aria-current="page" class="min-h-[44px] inline-flex items-center gap-1 px-xs font-label text-label-md text-secondary border-b-2 border-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary rounded-sm transition-colors duration-state-change">
+            <span>Student Information</span>
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">expand_more</span>
+          </button>
+          <div id="student-info-dropdown" class="hidden group-hover:block group-focus-within:block absolute left-0 top-full pt-1 w-[220px] z-50">
+            <div class="bg-surface border border-outline rounded shadow-md py-xs flex flex-col">
+              <a href="#getting-started" class="min-h-[44px] px-sm flex items-center font-body text-body-sm text-on-surface hover:bg-surface-secondary hover:text-secondary">Getting Started</a>
+              <a href="#student-support" class="min-h-[44px] px-sm flex items-center font-body text-body-sm text-on-surface hover:bg-surface-secondary hover:text-secondary">Student Support</a>
+              <a href="#forms-policies" class="min-h-[44px] px-sm flex items-center font-body text-body-sm text-on-surface hover:bg-surface-secondary hover:text-secondary">Forms &amp; Policies</a>
+              <a href="#faqs" class="min-h-[44px] px-sm flex items-center font-body text-body-sm text-on-surface hover:bg-surface-secondary hover:text-secondary">FAQs</a>
+            </div>
+          </div>
+        </div>
+
+        <a href="/contact" class="min-h-[44px] inline-flex items-center px-xs font-label text-label-md text-on-surface hover:text-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary rounded-sm transition-colors duration-state-change">
+          Contact
+        </a>
+
+        <a href="/contact" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center min-h-[44px] px-md py-xs rounded bg-secondary text-on-secondary hover:bg-secondary-hover active:bg-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Enquire now</span>
+        </a>
+      </nav>
+
+      <div class="flex lg:hidden items-center gap-xs">
+        <button type="button" id="mobile-menu-toggle" aria-expanded="false" aria-controls="mobile-nav-drawer" aria-label="Open navigation menu" class="inline-flex items-center gap-xs min-h-[44px] px-sm rounded border border-outline bg-surface text-primary hover:bg-surface-secondary">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">menu</span>
+          <span class="font-label text-label-md">Menu</span>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-nav-drawer" class="hidden lg:hidden border-t border-outline bg-surface px-md py-md">
+      <nav aria-label="Mobile navigation" class="flex flex-col gap-xs">
+        <a href="/" class="min-h-[44px] px-sm flex items-center rounded font-label text-label-md text-on-surface hover:bg-surface-secondary">Home</a>
+        <a href="/courses" class="min-h-[44px] px-sm flex items-center rounded font-label text-label-md text-on-surface hover:bg-surface-secondary">Courses</a>
+        <a href="/#about-nexus" class="min-h-[44px] px-sm flex items-center rounded font-label text-label-md text-on-surface hover:bg-surface-secondary">About Nexus</a>
+        <a href="#student-information" class="min-h-[44px] px-sm flex items-center rounded font-label text-label-md text-secondary bg-primary-container" aria-current="page">Student Information</a>
+        <a href="/contact" class="min-h-[44px] px-sm flex items-center rounded font-label text-label-md text-on-surface hover:bg-surface-secondary">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="flex-1">
+    <!-- Page Header: Breadcrumb, Title & Concise Intro -->
+    <section id="student-information" class="bg-surface-secondary border-b border-outline py-xl">
+      <div class="max-w-[1200px] mx-auto px-md flex flex-col gap-md">
+        <nav aria-label="Breadcrumb">
+          <ol class="flex items-center gap-xs font-body text-body-sm text-on-surface-muted">
+            <li><a href="/" class="hover:text-secondary hover:underline">Home</a></li>
+            <li aria-hidden="true">/</li>
+            <li class="font-label text-label-md text-primary" aria-current="page">Student Information</li>
+          </ol>
+        </nav>
+
+        <div class="max-w-3xl flex flex-col gap-sm">
+          <h1 class="font-display text-display-lg-mobile md:text-display-lg text-primary text-balance">
+            Student Information
+          </h1>
+          <p class="font-body text-body-lg text-on-surface max-w-prose text-pretty">
+            Review admissions criteria, technology requirements, student support services, key policies, and answers to common questions for domestic learners in Australia.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Four Large Navigation Cards -->
+    <section class="bg-surface py-xl border-b border-outline">
+      <div class="max-w-[1200px] mx-auto px-md flex flex-col gap-lg">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-lg items-stretch">
+          <!-- Card 1: Getting Started -->
+          <a href="#getting-started" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-surface border border-outline rounded-md p-lg flex flex-col justify-between gap-md hover:border-secondary hover:bg-surface-tint focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary transition-colors duration-state-change shadow-sm">
+            <div class="flex flex-col gap-sm">
+              <div class="flex items-center justify-between gap-sm">
+                <div class="w-12 h-12 rounded bg-primary-container flex items-center justify-center text-secondary">
+                  <span class="material-symbols-outlined text-[26px]" aria-hidden="true">compass_calibration</span>
+                </div>
+                <span class="material-symbols-outlined text-secondary text-[24px]" aria-hidden="true">arrow_downward</span>
+              </div>
+              <h2 data-design-text-token="title-lg" class="font-headline text-headline-md text-primary">
+                Getting Started
+              </h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface text-pretty">
+                Domestic eligibility, age and academic entry requirements, LLND assessment, the 11-item technology checklist, USI, and RPL or Credit Transfer.
+              </p>
+            </div>
+            <span class="font-label text-label-md text-secondary">Read Getting Started</span>
+          </a>
+
+          <!-- Card 2: Student Support -->
+          <a href="#student-support" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-surface border border-outline rounded-md p-lg flex flex-col justify-between gap-md hover:border-secondary hover:bg-surface-tint focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary transition-colors duration-state-change shadow-sm">
+            <div class="flex flex-col gap-sm">
+              <div class="flex items-center justify-between gap-sm">
+                <div class="w-12 h-12 rounded bg-primary-container flex items-center justify-center text-secondary">
+                  <span class="material-symbols-outlined text-[26px]" aria-hidden="true">support_agent</span>
+                </div>
+                <span class="material-symbols-outlined text-secondary text-[24px]" aria-hidden="true">arrow_downward</span>
+              </div>
+              <h2 data-design-text-token="title-lg" class="font-headline text-headline-md text-primary">
+                Student Support
+              </h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface text-pretty">
+                No-cost academic, LLND, study skills, engagement, and reasonable adjustment support, plus clear scope boundaries for external services.
+              </p>
+            </div>
+            <span class="font-label text-label-md text-secondary">Read Student Support</span>
+          </a>
+
+          <!-- Card 3: Forms & Policies -->
+          <a href="#forms-policies" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-surface border border-outline rounded-md p-lg flex flex-col justify-between gap-md hover:border-secondary hover:bg-surface-tint focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary transition-colors duration-state-change shadow-sm">
+            <div class="flex flex-col gap-sm">
+              <div class="flex items-center justify-between gap-sm">
+                <div class="w-12 h-12 rounded bg-primary-container flex items-center justify-center text-secondary">
+                  <span class="material-symbols-outlined text-[26px]" aria-hidden="true">description</span>
+                </div>
+                <span class="material-symbols-outlined text-secondary text-[24px]" aria-hidden="true">arrow_downward</span>
+              </div>
+              <h2 data-design-text-token="title-lg" class="font-headline text-headline-md text-primary">
+                Forms &amp; Policies
+              </h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface text-pretty">
+                Core governance policies including Fees &amp; Refunds, Privacy, Complaints &amp; Appeals, and Copyright, plus how to request current fee schedules.
+              </p>
+            </div>
+            <span class="font-label text-label-md text-secondary">View Forms &amp; Policies</span>
+          </a>
+
+          <!-- Card 4: FAQs -->
+          <a href="#faqs" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-surface border border-outline rounded-md p-lg flex flex-col justify-between gap-md hover:border-secondary hover:bg-surface-tint focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary transition-colors duration-state-change shadow-sm">
+            <div class="flex flex-col gap-sm">
+              <div class="flex items-center justify-between gap-sm">
+                <div class="w-12 h-12 rounded bg-primary-container flex items-center justify-center text-secondary">
+                  <span class="material-symbols-outlined text-[26px]" aria-hidden="true">help_outline</span>
+                </div>
+                <span class="material-symbols-outlined text-secondary text-[24px]" aria-hidden="true">arrow_downward</span>
+              </div>
+              <h2 data-design-text-token="title-lg" class="font-headline text-headline-md text-primary">
+                FAQs
+              </h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface text-pretty">
+                Answers on our 52-week blended delivery model, laptop requirements, LLND review, RPL and credit transfer, support, and Mental Health placement.
+              </p>
+            </div>
+            <span class="font-label text-label-md text-secondary">Browse FAQs</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 1: Getting Started -->
+    <section id="getting-started" class="bg-surface-secondary py-2xl border-b border-outline">
+      <div class="max-w-[1200px] mx-auto px-md flex flex-col gap-lg">
+        <div class="max-w-3xl flex flex-col gap-xs">
+          <span class="font-label text-label-sm uppercase text-secondary">Admissions &amp; Preparation</span>
+          <h2 class="font-headline text-headline-lg text-primary">Getting Started</h2>
+          <p class="font-body text-body-md text-on-surface">
+            All three qualifications share consistent entry standards designed to support adult domestic learners across blended delivery.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-lg items-start">
+          <!-- Entry Criteria, LLND, USI, RPL/CT -->
+          <div class="flex flex-col gap-md">
+            <div class="bg-surface border border-outline rounded-md p-lg flex flex-col gap-sm">
+              <h3 class="font-title text-title-lg text-primary">Eligibility &amp; Entry Criteria</h3>
+              <ul class="flex flex-col gap-xs font-body text-body-md text-on-surface list-disc pl-md">
+                <li><strong>Domestic students only:</strong> Open to Australian citizens, New Zealand citizens, and Australian permanent residents.</li>
+                <li><strong>Minimum age:</strong> Applicants must be 18 years or older at course commencement.</li>
+                <li><strong>Academic level:</strong> Completion of Year 12 (or equivalent) or a higher qualification.</li>
+                <li><strong>LLND assessment:</strong> Pre-enrolment Language, Literacy, Numeracy and Digital (LLND) review to confirm readiness and identify any support needs early.</li>
+              </ul>
+            </div>
+
+            <div class="bg-surface border border-outline rounded-md p-lg flex flex-col gap-sm">
+              <h3 class="font-title text-title-lg text-primary">Unique Student Identifier (USI)</h3>
+              <p class="font-body text-body-md text-on-surface">
+                Students undertaking nationally recognised training in Australia require a valid Unique Student Identifier (USI) before a qualification or statement of attainment can be issued. You can create or retrieve your USI at no cost through the Australian Government USI portal.
+              </p>
+            </div>
+
+            <div class="bg-surface border border-outline rounded-md p-lg flex flex-col gap-sm">
+              <h3 class="font-title text-title-lg text-primary">RPL &amp; Credit Transfer</h3>
+              <ul class="flex flex-col gap-xs font-body text-body-md text-on-surface list-disc pl-md">
+                <li><strong>Recognition of Prior Learning (RPL):</strong> Available through a structured, evidence-based assessment of prior work and life experience. RPL is not automatic.</li>
+                <li><strong>Credit Transfer:</strong> Granted upon verification of authenticated AQF qualifications or VET transcripts showing equivalent unit outcomes.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- 11-Item Laptop & Software Checklist -->
+          <div class="bg-surface border border-outline rounded-md p-lg flex flex-col gap-sm">
+            <h3 class="font-title text-title-lg text-primary">Student Technology &amp; Laptop Checklist</h3>
+            <p class="font-body text-body-sm text-on-surface-muted">
+              Students must bring and maintain their own laptop and software for blended learning activities and assessments:
+            </p>
+            <ol class="flex flex-col gap-xs font-body text-body-md text-on-surface list-decimal pl-md">
+              <li>Personal laptop running Windows 10/11 or macOS 12 or newer</li>
+              <li>Minimum 8 GB RAM for smooth browser and document multitasking</li>
+              <li>At least 256 GB local storage with available space for coursework</li>
+              <li>Stable broadband internet connection for online sessions and LMS access</li>
+              <li>Updated modern web browser (Chrome, Edge, or Safari)</li>
+              <li>Microsoft 365 productivity suite (Word, Excel, and PowerPoint)</li>
+              <li>PDF reader and annotation software</li>
+              <li>Working webcam and microphone for live online workshops</li>
+              <li>Headset or earphones for clear audio during online classes</li>
+              <li>Reliable charger and battery capacity for face-to-face workshop days</li>
+              <li>Basic digital literacy to navigate online learning portals and upload assessments</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Student Support -->
+    <section id="student-support" class="bg-surface py-2xl border-b border-outline">
+      <div class="max-w-[1200px] mx-auto px-md flex flex-col gap-lg">
+        <div class="max-w-3xl flex flex-col gap-xs">
+          <span class="font-label text-label-sm uppercase text-secondary">Wellbeing &amp; Learning Assistance</span>
+          <h2 class="font-headline text-headline-lg text-primary">Student Support</h2>
+          <p class="font-body text-body-md text-on-surface">
+            Nexus College Australia provides structured academic and wellbeing support at no additional cost to enrolled students, with clear boundaries around external specialist services.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-lg">
+          <div class="bg-surface-secondary border border-outline rounded-md p-lg flex flex-col gap-sm">
+            <h3 class="font-title text-title-lg text-primary">Included Support (No Extra Cost)</h3>
+            <ul class="flex flex-col gap-xs font-body text-body-md text-on-surface list-disc pl-md">
+              <li><strong>Academic &amp; assessment guidance:</strong> Trainer and assessor support with unit requirements and assessment tasks.</li>
+              <li><strong>Study planning &amp; resubmission support:</strong> Structured catch-up plans and feedback on assessment resubmissions.</li>
+              <li><strong>Time management &amp; study skills:</strong> Practical strategies for balancing blended study and self-directed hours.</li>
+              <li><strong>LLND support:</strong> Targeted assistance identified through pre-enrolment LLND review or trainer referral.</li>
+              <li><strong>Engagement &amp; re-engagement:</strong> Proactive check-ins when attendance or online progress slows.</li>
+              <li><strong>Reasonable adjustment:</strong> Fair adjustments to learning or assessment delivery without altering unit competency standards.</li>
+            </ul>
+          </div>
+
+          <div class="bg-surface border border-outline rounded-md p-lg flex flex-col justify-between gap-md">
+            <div class="flex flex-col gap-sm">
+              <h3 class="font-title text-title-lg text-primary">Support Scope &amp; Exclusions</h3>
+              <p class="font-body text-body-md text-on-surface">
+                While Nexus supports your educational progress and can help connect you with external community directories, college support does not include:
+              </p>
+              <ul class="flex flex-col gap-xs font-body text-body-md text-on-surface list-disc pl-md">
+                <li>External clinical, medical, or specialist counselling treatment</li>
+                <li>Personal software licences or hardware purchases</li>
+                <li>Tuition fee waivers or financial sponsorship</li>
+                <li>External placement background checks, clearances, or site inspections</li>
+              </ul>
+            </div>
+            <div class="pt-sm border-t border-outline font-body text-body-sm text-on-surface-muted">
+              Support enquiries: <a href="mailto:nexuscollegeaustralia@gmail.com" class="text-secondary underline">nexuscollegeaustralia@gmail.com</a> or <a href="tel:0468702814" class="text-secondary underline">0468 702 814</a>.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Forms & Policies -->
+    <section id="forms-policies" class="bg-surface-secondary py-2xl border-b border-outline">
+      <div class="max-w-[1200px] mx-auto px-md flex flex-col gap-lg">
+        <div class="max-w-3xl flex flex-col gap-xs">
+          <span class="font-label text-label-sm uppercase text-secondary">Governance &amp; Student Rights</span>
+          <h2 class="font-headline text-headline-lg text-primary">Forms &amp; Policies</h2>
+          <p class="font-body text-body-md text-on-surface">
+            Key student policies and governance documents are maintained to protect student rights, privacy, and transparent fee handling.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-md">
+          <div class="bg-surface border border-outline rounded-md p-md flex flex-col gap-xs">
+            <span class="material-symbols-outlined text-secondary text-[24px]" aria-hidden="true">payments</span>
+            <h3 class="font-title text-title-md text-primary">Fees &amp; Refunds Policy</h3>
+            <p class="font-body text-body-sm text-on-surface-muted">
+              Sets out tuition fee schedules, payment terms, cooling-off periods, and refund eligibility.
+            </p>
+          </div>
+          <div class="bg-surface border border-outline rounded-md p-md flex flex-col gap-xs">
+            <span class="material-symbols-outlined text-secondary text-[24px]" aria-hidden="true">shield</span>
+            <h3 class="font-title text-title-md text-primary">Privacy Policy</h3>
+            <p class="font-body text-body-sm text-on-surface-muted">
+              Explains how personal, enquiry, and student records are collected, stored, and protected.
+            </p>
+          </div>
+          <div class="bg-surface border border-outline rounded-md p-md flex flex-col gap-xs">
+            <span class="material-symbols-outlined text-secondary text-[24px]" aria-hidden="true">gavel</span>
+            <h3 class="font-title text-title-md text-primary">Complaints &amp; Appeals</h3>
+            <p class="font-body text-body-sm text-on-surface-muted">
+              Outlines fair, timely, and confidential pathways to raise academic or administrative concerns.
+            </p>
+          </div>
+          <div class="bg-surface border border-outline rounded-md p-md flex flex-col gap-xs">
+            <span class="material-symbols-outlined text-secondary text-[24px]" aria-hidden="true">copyright</span>
+            <h3 class="font-title text-title-md text-primary">Copyright &amp; Integrity</h3>
+            <p class="font-body text-body-sm text-on-surface-muted">
+              Covers assessment authenticity, referencing expectations, and learning material use.
+            </p>
+          </div>
+        </div>
+
+        <div class="bg-surface border border-outline rounded-md p-md flex flex-col md:flex-row md:items-center justify-between gap-md">
+          <p class="font-body text-body-md text-on-surface max-w-3xl">
+            Contact Nexus College Australia for current tuition fees, payment arrangements and applicable additional costs before making any commitment.
+          </p>
+          <a href="/contact" class="inline-flex items-center justify-center min-h-[44px] px-md py-xs rounded bg-secondary text-on-secondary hover:bg-secondary-hover font-label text-label-md shrink-0">
+            Request fee information
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: FAQs -->
+    <section id="faqs" class="bg-surface py-2xl border-b border-outline">
+      <div class="max-w-[1200px] mx-auto px-md flex flex-col gap-lg">
+        <div class="max-w-3xl flex flex-col gap-xs">
+          <span class="font-label text-label-sm uppercase text-secondary">Common Questions</span>
+          <h2 class="font-headline text-headline-lg text-primary">Frequently Asked Questions</h2>
+        </div>
+
+        <div class="flex flex-col gap-sm max-w-4xl">
+          <details class="bg-surface-secondary border border-outline rounded-md p-md group" open>
+            <summary class="font-title text-title-md text-primary cursor-pointer list-none flex items-center justify-between gap-sm min-h-[44px]">
+              <span>How is the 52-week blended learning model structured?</span>
+              <span class="material-symbols-outlined text-secondary text-[20px] shrink-0" aria-hidden="true">expand_more</span>
+            </summary>
+            <p class="font-body text-body-md text-on-surface pt-sm border-t border-outline mt-xs">
+              Each qualification runs over 52 weeks, comprising 44 tuition weeks and 8 scheduled break weeks. Delivery blends face-to-face workshops at our Melbourne location, online learning activities, and structured self-directed study.
+            </p>
+          </details>
+
+          <details class="bg-surface-secondary border border-outline rounded-md p-md group">
+            <summary class="font-title text-title-md text-primary cursor-pointer list-none flex items-center justify-between gap-sm min-h-[44px]">
+              <span>Do I need my own laptop and software?</span>
+              <span class="material-symbols-outlined text-secondary text-[20px] shrink-0" aria-hidden="true">expand_more</span>
+            </summary>
+            <p class="font-body text-body-md text-on-surface pt-sm border-t border-outline mt-xs">
+              Yes. Students are required to provide their own Windows or macOS laptop, reliable broadband internet, Microsoft 365 (Word, Excel, PowerPoint), a PDF reader, and a working webcam and microphone.
+            </p>
+          </details>
+
+          <details class="bg-surface-secondary border border-outline rounded-md p-md group">
+            <summary class="font-title text-title-md text-primary cursor-pointer list-none flex items-center justify-between gap-sm min-h-[44px]">
+              <span>What happens during the pre-enrolment LLND review?</span>
+              <span class="material-symbols-outlined text-secondary text-[20px] shrink-0" aria-hidden="true">expand_more</span>
+            </summary>
+            <p class="font-body text-body-md text-on-surface pt-sm border-t border-outline mt-xs">
+              The Language, Literacy, Numeracy and Digital (LLND) assessment checks your readiness for the qualification level and helps us arrange targeted academic or study-skills support early.
+            </p>
+          </details>
+
+          <details class="bg-surface-secondary border border-outline rounded-md p-md group">
+            <summary class="font-title text-title-md text-primary cursor-pointer list-none flex items-center justify-between gap-sm min-h-[44px]">
+              <span>Can I apply for RPL or Credit Transfer?</span>
+              <span class="material-symbols-outlined text-secondary text-[20px] shrink-0" aria-hidden="true">expand_more</span>
+            </summary>
+            <p class="font-body text-body-md text-on-surface pt-sm border-t border-outline mt-xs">
+              Yes. Recognition of Prior Learning (RPL) is assessed through an evidence-based review of your relevant experience, and Credit Transfer is granted upon verifying AQF qualifications or VET transcripts. Neither is automatic.
+            </p>
+          </details>
+
+          <details class="bg-surface-secondary border border-outline rounded-md p-md group">
+            <summary class="font-title text-title-md text-primary cursor-pointer list-none flex items-center justify-between gap-sm min-h-[44px]">
+              <span>What student support is included without extra fees?</span>
+              <span class="material-symbols-outlined text-secondary text-[20px] shrink-0" aria-hidden="true">expand_more</span>
+            </summary>
+            <p class="font-body text-body-md text-on-surface pt-sm border-t border-outline mt-xs">
+              Academic guidance, study planning, resubmission support, LLND assistance, engagement check-ins, and reasonable adjustments are provided at no extra cost. External clinical services, personal software, and placement checks are excluded.
+            </p>
+          </details>
+
+          <details class="bg-surface-secondary border border-outline rounded-md p-md group">
+            <summary class="font-title text-title-md text-primary cursor-pointer list-none flex items-center justify-between gap-sm min-h-[44px]">
+              <span>Which course includes a work placement?</span>
+              <span class="material-symbols-outlined text-secondary text-[20px] shrink-0" aria-hidden="true">expand_more</span>
+            </summary>
+            <p class="font-body text-body-md text-on-surface pt-sm border-t border-outline mt-xs">
+              CHC43315 Certificate IV in Mental Health requires an 80-hour student-sourced, college-approved work placement. CHC51015 Diploma of Counselling and BSB50920 Diploma of Quality Auditing do not require work placement.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Help Band -->
+    <section id="contact" class="bg-primary-container py-xl border-b border-outline">
+      <div class="max-w-[1200px] mx-auto px-md flex flex-col md:flex-row md:items-center justify-between gap-md">
+        <div class="flex flex-col gap-xs max-w-2xl">
+          <h2 class="font-headline text-headline-md text-primary">Need further information?</h2>
+          <p class="font-body text-body-md text-on-surface">
+            Contact our Melbourne team on 0468 702 814 or email nexuscollegeaustralia@gmail.com with general enquiries.
+          </p>
+        </div>
+        <a href="/contact" class="inline-flex items-center justify-center min-h-[44px] px-md py-xs rounded bg-secondary text-on-secondary hover:bg-secondary-hover font-label text-label-lg shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary focus-visible:ring-offset-2">
+          Make an enquiry
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Footer -->
+  <footer class="bg-primary text-on-primary pt-xl pb-lg">
+    <div class="max-w-[1200px] mx-auto px-md flex flex-col gap-xl">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-lg">
+        <div class="flex flex-col gap-sm">
+          <div class="bg-surface rounded p-xs w-fit flex items-center gap-xs">
+            <div class="w-[52px] h-[40px] overflow-hidden bg-surface shrink-0 flex items-center justify-center">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDYdpvLhzuoDpr5-1az6GZ4M413qn3ff1TnvuGIr93VdJ7rIN26kxjPWBb41595fGJpY0CrxNILT81Pyeh5c44Rxnw3VziQnyBUymIzh6jMnmC6rmnSPvmznuLcCnASJDuc9LIO8DYhQJsdoyOh7YEu4rkshbXrC0SN2mcSdlexft0XWlKDarsmNkn6t1FNXTYbcRb0euBhKkpFmAZYiXFt8Dm3q2VrJI-xvtedgnKaWAIJSoK3WFh89g" alt="Nexus logo" class="w-full h-full object-cover scale-[1.40] translate-y-[2%]">
+            </div>
+            <span class="font-headline text-label-md text-primary pr-1">College Australia</span>
+          </div>
+          <p class="font-body text-body-sm text-on-primary/85 max-w-xs">
+            An Australian vocational education college serving domestic students in mental health, counselling, and quality auditing.
+          </p>
+        </div>
+
+        <div class="flex flex-col gap-xs">
+          <h3 class="font-title text-title-md text-on-primary">Quick links</h3>
+          <ul class="flex flex-col gap-1 font-body text-body-sm text-on-primary/85">
+            <li><a href="/" class="inline-flex items-center min-h-[36px] hover:text-on-primary hover:underline">Home</a></li>
+            <li><a href="/courses" class="inline-flex items-center min-h-[36px] hover:text-on-primary hover:underline">Courses</a></li>
+            <li><a href="/#about-nexus" class="inline-flex items-center min-h-[36px] hover:text-on-primary hover:underline">About Nexus</a></li>
+            <li><a href="/contact" class="inline-flex items-center min-h-[36px] hover:text-on-primary hover:underline">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="flex flex-col gap-xs">
+          <h3 class="font-title text-title-md text-on-primary">Student information</h3>
+          <ul class="flex flex-col gap-1 font-body text-body-sm text-on-primary/85">
+            <li><a href="#getting-started" class="inline-flex items-center min-h-[36px] hover:text-on-primary hover:underline">Getting Started</a></li>
+            <li><a href="#student-support" class="inline-flex items-center min-h-[36px] hover:text-on-primary hover:underline">Student Support</a></li>
+            <li><a href="#forms-policies" class="inline-flex items-center min-h-[36px] hover:text-on-primary hover:underline">Forms &amp; Policies</a></li>
+            <li><a href="#faqs" class="inline-flex items-center min-h-[36px] hover:text-on-primary hover:underline">FAQs</a></li>
+          </ul>
+        </div>
+
+        <div class="flex flex-col gap-xs">
+          <h3 class="font-title text-title-md text-on-primary">Contact &amp; entity details</h3>
+          <div class="flex flex-col gap-1 font-body text-body-sm text-on-primary/85">
+            <p>Email: <a href="mailto:nexuscollegeaustralia@gmail.com" class="hover:text-on-primary underline">nexuscollegeaustralia@gmail.com</a></p>
+            <p>Phone: <a href="tel:0468702814" class="hover:text-on-primary underline">0468 702 814</a></p>
+            <p class="pt-1">Melbourne location: Level 9, 416-420 Collins Street, Melbourne VIC 3000</p>
+          </div>
+          <div data-rto-code class="pt-xs border-t border-on-primary/20 flex flex-col gap-0.5 font-body text-body-sm text-on-primary/80">
+            <p>NEXUS COLLEGE AUSTRALIA PTY LTD</p>
+            <p>ACN: 701 809 261</p>
+            <p>Domestic students only</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="pt-md border-t border-on-primary/20 flex flex-col gap-sm">
+        <p class="font-body text-body-sm text-on-primary/80 max-w-3xl">
+          Nexus College Australia acknowledges the Traditional Custodians of the lands on which we work and learn, and pays respect to Elders past and present.
+        </p>
+        <div class="flex flex-wrap items-center justify-between gap-sm font-body text-body-sm text-on-primary/80">
+          <p>© 2026 Nexus College Australia Pty Ltd. All rights reserved.</p>
+          <div class="flex flex-wrap items-center gap-md">
+            <a href="#forms-policies" class="hover:text-on-primary hover:underline">Privacy</a>
+            <a href="#student-support" class="hover:text-on-primary hover:underline">Accessibility</a>
+            <a href="#forms-policies" class="hover:text-on-primary hover:underline">Complaints &amp; Appeals</a>
+            <a href="#forms-policies" class="hover:text-on-primary hover:underline">Copyright</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var toggle = document.getElementById('mobile-menu-toggle');
+      var drawer = document.getElementById('mobile-nav-drawer');
+      if (toggle && drawer) {
+        toggle.addEventListener('click', function () {
+          var isOpen = !drawer.classList.contains('hidden');
+          drawer.classList.toggle('hidden', isOpen);
+          toggle.setAttribute('aria-expanded', String(!isOpen));
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

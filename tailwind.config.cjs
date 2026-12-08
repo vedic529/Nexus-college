@@ -80,5 +80,5 @@ globalThis.tailwind.config = {
 };
 if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
-module.exports.content = ["./**/*.html"];
+module.exports.content = ["./*.html", "./courses/*.html", "./content/shared.json"];
 module.exports.plugins = [require("@tailwindcss/forms"),require("@tailwindcss/container-queries")];
